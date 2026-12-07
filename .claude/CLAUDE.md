@@ -5,7 +5,7 @@ Combines real-time data from three weather/wind sources.
 
 ## Tech Stack
 
-- Next.js 16 (React 19, TypeScript 5)
+- Next.js 16 (React 19, TypeScript 6)
 - Tailwind CSS 4 + PostCSS
 - SWR for client-side data fetching
 - ISR with 1-hour revalidation
