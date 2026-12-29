@@ -15,4 +15,4 @@ Router, Tailwind 4 and SWR. Pushing to `main` deploys production on Vercel.
 Commit scopes: `meetnet`, `openweather`, `windfinder`, `core`, `ui`, `pages`,
 `api`, `styles`, `build`, `deps`, `lint`, `analytics`.
 
-Read `.skills/update-dependencies/SKILL.md` before updating dependencies.
+Read `.agents/skills/update-dependencies/SKILL.md` before updating dependencies.
